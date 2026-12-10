@@ -1,0 +1,37 @@
+CREATE alunos
+TRACE ON
+HELP
+​INSERT 50 "Ana Silva" "Engenharia de Software"
+INSERT 20 "Bruno Costa" "Ciencia da Computacao"
+INSERT 80 "Carla Souza" "Sistemas de Informacao"
+INSERT 10 "Diego Lima" "Matematica"
+SHOW INDEX
+CHECK
+​INSERT 30 "Elena Rocha" "Fisica"
+INSERT 40 "Fabio Mendes" "Quimica"
+INSERT 60 "Gabriela Alves" "Estatistica"
+INSERT 70 "Henrique Dias" "Engenharia Eletrica"
+INSERT 90 "Isabela Martins" "Computacao"
+INSERT 100 "Joao Pereira" "Engenharia Mecanica"
+SHOW INDEX
+CHECK
+​SELECT 30
+SELECT 100
+SELECT 999
+​INSERT 30 "Chave Duplicada" "Erro Esperado"
+UPDATE 30 "Elena Rocha" "Astrofisica"
+SELECT 30
+UPDATE 999 "Inexistente" "Erro Esperado"
+​LIST
+​DELETE 10
+DELETE 20
+DELETE 50
+SHOW INDEX
+CHECK
+​DELETE 30
+DELETE 40
+DELETE 60
+SHOW INDEX
+CHECK
+LIST
+​EXIT
